@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@font-face {
+  font-family: 'Fractual'; /* ಫಾಂಟ್‌ಗೆ ನೀವು ನೀಡುವ ಹೆಸರು */
+  src: url('/fonts/Fractual-Regular.woff2') format('woff2'); /* ನಿಮ್ಮ ಫಾಂಟ್ ಫೈಲ್‌ನ ಪಾಥ್ */
+  font-weight: 400; 
+  font-style: normal;
+  font-display: swap; 
+}
+
+body {
+  font-family: 'Fractual', sans-serif; /* ಇಡೀ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಈ ಫಾಂಟ್ ಅನ್ವಯಿಸಲು */
+}
